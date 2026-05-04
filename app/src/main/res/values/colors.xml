@@ -1,0 +1,28 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="surfaceDark">#FF070B11</color>
+    <color name="surfaceDark2">#FF0D141D</color>
+    <color name="cardDark">#FF101821</color>
+    <color name="cardDarkSoft">#FF0C131B</color>
+    <color name="cardStroke">#FF243244</color>
+    <color name="accent">#FFD7A93D</color>
+    <color name="accentSoft">#FFF1D48D</color>
+    <color name="accent2">#FF3CC4C0</color>
+    <color name="accent2Soft">#FFA5F1EF</color>
+    <color name="textPrimary">#FFF5F7FB</color>
+    <color name="textSecondary">#FFD3D9E5</color>
+    <color name="textHint">#FF8A96A7</color>
+    <color name="inputFill">#FF15202C</color>
+    <color name="displayFill">#FF0B121B</color>
+    <color name="stopRed">#FFD8525D</color>
+    <color name="stopRedDark">#FFAF3347</color>
+    <color name="trackBase">#FF233143</color>
+    <color name="accentBlue">#FFD7A93D</color>
+    <color name="panelDark">#FF15202C</color>
+
+    <color name="transportPlayStroke">#FFF3D995</color>
+    <color name="transportShadow">#33000000</color>
+
+</resources>
